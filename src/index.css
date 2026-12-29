@@ -47,6 +47,184 @@
   font-variant-numeric: tabular-nums;
 }
 
+/* --- Bright 3D Adrisah Solutions Logo Intro --- */
+@keyframes adrisah-intro-spin3d {
+  0% {
+    opacity: 0;
+    transform: translateZ(-260px) scale(0.32) rotateY(-240deg) rotateX(28deg) rotateZ(-14deg);
+  }
+  42% {
+    opacity: 1;
+    transform: translateZ(35px) scale(1.08) rotateY(20deg) rotateX(-8deg) rotateZ(4deg);
+  }
+  65% {
+    opacity: 1;
+    transform: translateZ(18px) scale(1) rotateY(-10deg) rotateX(5deg) rotateZ(-1deg);
+  }
+  82% {
+    opacity: 1;
+    transform: translateZ(12px) scale(1.03) rotateY(8deg) rotateX(-4deg) rotateZ(0deg);
+  }
+  100% {
+    opacity: 1;
+    transform: translateZ(0px) scale(1) rotateY(0deg) rotateX(0deg) rotateZ(0deg);
+  }
+}
+
+@keyframes adrisah-orbit-a {
+  0% {
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(68deg) rotateY(-18deg) rotateZ(360deg);
+  }
+}
+
+@keyframes adrisah-orbit-b {
+  0% {
+    transform: rotateX(72deg) rotateY(28deg) rotateZ(120deg);
+  }
+  100% {
+    transform: rotateX(72deg) rotateY(28deg) rotateZ(-240deg);
+  }
+}
+
+@keyframes adrisah-orbit-c {
+  0% {
+    transform: rotateX(58deg) rotateY(-42deg) rotateZ(200deg);
+  }
+  100% {
+    transform: rotateX(58deg) rotateY(-42deg) rotateZ(560deg);
+  }
+}
+
+@keyframes adrisah-sheen {
+  0% {
+    transform: translateX(-140%) skewX(-24deg);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.9;
+  }
+  55% {
+    opacity: 0.85;
+  }
+  100% {
+    transform: translateX(220%) skewX(-24deg);
+    opacity: 0;
+  }
+}
+
+@keyframes adrisah-aura-pulse {
+  0%, 100% {
+    transform: scale(0.95);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes adrisah-wordmark-pop {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) rotateX(-55deg) scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) rotateX(0deg) scale(1);
+  }
+}
+
+@keyframes adrisah-sparkle {
+  0% {
+    opacity: 0;
+    transform: translate(0, 0) scale(0.2);
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translate(var(--sx), var(--sy)) scale(1.25);
+  }
+}
+
+@keyframes adrisah-bar-fill {
+  0% {
+    transform: scaleX(0);
+  }
+  100% {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes adrisah-halo-spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.intro-scene-3d {
+  perspective: 1200px;
+}
+
+.intro-preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.animate-intro-spin3d {
+  animation: adrisah-intro-spin3d 2.05s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-intro-orbit-a {
+  animation: adrisah-orbit-a 3.2s linear infinite;
+}
+
+.animate-intro-orbit-b {
+  animation: adrisah-orbit-b 4.1s linear infinite;
+}
+
+.animate-intro-orbit-c {
+  animation: adrisah-orbit-c 3.7s linear infinite;
+}
+
+.animate-intro-sheen {
+  animation: adrisah-sheen 1.5s ease-in-out 0.9s infinite;
+}
+
+.animate-intro-aura {
+  animation: adrisah-aura-pulse 2.2s ease-in-out infinite;
+}
+
+.animate-intro-halo {
+  animation: adrisah-halo-spin 10s linear infinite;
+}
+
+.animate-intro-wordmark {
+  opacity: 0;
+  animation: adrisah-wordmark-pop 0.8s cubic-bezier(0.22, 1, 0.36, 1) 0.55s forwards;
+}
+
+.animate-intro-slogan {
+  opacity: 0;
+  animation: adrisah-wordmark-pop 0.75s cubic-bezier(0.22, 1, 0.36, 1) 0.95s forwards;
+}
+
+.animate-intro-sparkle {
+  animation: adrisah-sparkle 1.8s ease-out infinite;
+}
+
+.animate-intro-bar {
+  transform-origin: left center;
+  background-image: linear-gradient(90deg, #003580 0%, #0ea5e9 36%, #00c853 72%, #facc15 100%);
+  animation: adrisah-bar-fill 2.8s cubic-bezier(0.25, 0.8, 0.35, 1) forwards;
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

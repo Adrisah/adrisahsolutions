@@ -23,6 +23,7 @@ import { CustomerDashboard } from './components/CustomerDashboard.tsx';
 import { ProviderDashboard } from './components/ProviderDashboard.tsx';
 import { AdminDashboard } from './components/AdminDashboard.tsx';
 import { FloatingWidgets } from './components/AdrisahAssistant.tsx';
+import { LogoIntro3D } from './components/LogoIntro3D.tsx';
 
 const FALLBACK_SETTINGS: SiteSettings = {
   contactPhones: ['0952683929', '0950105569'],
@@ -75,6 +76,7 @@ export default function App() {
   }>({});
   const [dashboardRefresh, setDashboardRefresh] = useState(0);
   const [assistantOpen, setAssistantOpen] = useState(false);
+  const [showIntro, setShowIntro] = useState(true);
 
   async function loadCatalog() {
     setCatalogError('');
@@ -149,6 +151,7 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-brand-900">
+      {showIntro && <LogoIntro3D onFinish={() => setShowIntro(false)} />}
       <Navbar
         currentView={view}
         user={user}
