@@ -1,4 +1,4 @@
-import { useState, type FormEvent, type ChangeEvent } from 'react';
+import { useEffect, useRef, useState, type FormEvent, type ChangeEvent } from 'react';
 import {
   X,
   CheckCircle2,
@@ -74,6 +74,15 @@ export function RequestServiceModal({
   const [showContactChoice, setShowContactChoice] = useState(false);
   const [pendingSubmit, setPendingSubmit] = useState(false);
   const [chosenChannel, setChosenChannel] = useState<'whatsapp' | 'email' | null>(null);
+  const channelTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    return () => {
+      if (channelTimerRef.current !== null) {
+        window.clearTimeout(channelTimerRef.current);
+      }
+    };
+  }, []);
 
   if (!isOpen) return null;
 
@@ -204,8 +213,12 @@ export function RequestServiceModal({
   function handleChannelSelect(channel: 'whatsapp' | 'email') {
     setChosenChannel(channel);
     const shouldPersist = pendingSubmit && Boolean(user) && user?.role !== 'provider';
+    if (channelTimerRef.current !== null) {
+      window.clearTimeout(channelTimerRef.current);
+    }
     // Delay unmounting the clicked <a> briefly so the browser reliably launches WhatsApp/Email
-    window.setTimeout(() => {
+    channelTimerRef.current = window.setTimeout(() => {
+      channelTimerRef.current = null;
       setShowContactChoice(false);
       setPendingSubmit(false);
       if (shouldPersist) {

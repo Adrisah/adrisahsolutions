@@ -35,6 +35,45 @@ export function loadStore(): DatabaseState {
         if (parsed.siteSettings?.whatsappNumber === '+260000000000') {
           parsed.siteSettings.whatsappNumber = '+260952683929';
         }
+        let migrated = false;
+        if (parsed.serviceCategories.some((c) => c.id === 'cat-hr' || c.slug === 'recruitment-hr')) {
+          parsed.serviceCategories = parsed.serviceCategories
+            .filter((c) => c.id !== 'cat-hr' && c.slug !== 'recruitment-hr')
+            .sort((a, b) => a.sortOrder - b.sortOrder)
+            .map((c, idx) => ({
+              ...c,
+              code: String.fromCharCode(65 + idx),
+              sortOrder: idx + 1,
+            }));
+          migrated = true;
+        }
+        if (Array.isArray(parsed.services)) {
+          const filteredServices = parsed.services.filter(
+            (s) => s.categoryId !== 'cat-hr' && !s.id.startsWith('srv-hr-')
+          );
+          if (filteredServices.length !== parsed.services.length) {
+            parsed.services = filteredServices;
+            migrated = true;
+          }
+        }
+        if (Array.isArray(parsed.providerProfiles)) {
+          for (const profile of parsed.providerProfiles) {
+            if (Array.isArray(profile.serviceCategoryIds) && profile.serviceCategoryIds.includes('cat-hr')) {
+              profile.serviceCategoryIds = profile.serviceCategoryIds.filter((id) => id !== 'cat-hr');
+              migrated = true;
+            }
+          }
+        }
+        if (Array.isArray(parsed.commissionSettings)) {
+          const filteredSettings = parsed.commissionSettings.filter((r) => r.categoryId !== 'cat-hr');
+          if (filteredSettings.length !== parsed.commissionSettings.length) {
+            parsed.commissionSettings = filteredSettings;
+            migrated = true;
+          }
+        }
+        if (migrated) {
+          persistSync(parsed);
+        }
         stateCache = parsed;
         return stateCache;
       }

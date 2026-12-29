@@ -1,0 +1,1805 @@
+{
+  "sequenceCounter": 3,
+  "users": [
+    {
+      "id": "demo-cust-1",
+      "email": "chanda.mulenga@demo.adrisah.zm",
+      "fullName": "Chanda Mulenga (Demo)",
+      "phone": "+260 97 000 1001",
+      "role": "customer",
+      "status": "active",
+      "emailVerified": true,
+      "isDemo": true,
+      "passwordHash": "2d6efece429164998a1a76bb3b0aa627f9ff9d2c49242c1d0816006218a0676c70e0500a630d768c70d7c624d45b046572fb98cdd7a9526b2df8527efcf5b106",
+      "passwordSalt": "2f8f830971d0d4580835e22da7646ec5",
+      "createdAt": "2026-12-05T07:54:59.683Z"
+    },
+    {
+      "id": "demo-cust-2",
+      "email": "mwape.banda@demo.adrisah.zm",
+      "fullName": "Mwape Banda (Demo)",
+      "phone": "+260 96 000 1002",
+      "role": "customer",
+      "status": "active",
+      "emailVerified": true,
+      "isDemo": true,
+      "passwordHash": "40c062fe0ef8dbce165bb77e2000773ac044900fa52fb07bc6e1ad977e4b69454c3ce9c47d0a3deec3d75cf752c362755827d7194d96cd7486ceaea09286f239",
+      "passwordSalt": "01c21b3bdb43e6d4b7f58cf675e58d43",
+      "createdAt": "2026-12-14T07:54:59.730Z"
+    },
+    {
+      "id": "demo-prov-1",
+      "email": "sungrid.solar@demo.adrisah.zm",
+      "fullName": "Kelvin Phiri (Demo)",
+      "phone": "+260 97 000 2001",
+      "role": "provider",
+      "status": "active",
+      "emailVerified": true,
+      "isDemo": true,
+      "passwordHash": "313f43ceed357cda9cc5666bd9e8cbb74032202b2c2a12ea77362fda87f0ee99d9792efca4740b6d719ce4049d19b4c6fb3031ad6ce2650b87108d0fe7337211",
+      "passwordSalt": "5affd15a1293df626592fa8e9f1bf4e6",
+      "createdAt": "2026-11-19T07:54:59.779Z"
+    },
+    {
+      "id": "demo-prov-2",
+      "email": "lusaka.fix@demo.adrisah.zm",
+      "fullName": "Thandiwe Lungu (Demo)",
+      "phone": "+260 95 000 2002",
+      "role": "provider",
+      "status": "active",
+      "emailVerified": true,
+      "isDemo": true,
+      "passwordHash": "2f4625da41e81cc8cbd4666b9d8de279f36da72e5f57159268e1dcac099aabf23378d89e7f97f80dd6aeb0d05d503972f01e43091818d205ad1aa9092a895e2f",
+      "passwordSalt": "9accaad072c1dbb915b300129ad7f436",
+      "createdAt": "2026-11-27T07:54:59.825Z"
+    },
+    {
+      "id": "demo-prov-3",
+      "email": "copper.shield@demo.adrisah.zm",
+      "fullName": "Bwalya Mumba (Demo)",
+      "phone": "+260 97 000 2003",
+      "role": "provider",
+      "status": "active",
+      "emailVerified": true,
+      "isDemo": true,
+      "passwordHash": "2dc03e6e7aac645b5482e6701e13e5c3177c0c5e1b802a42d00b5ef9a9c793852ae248d708d5ea3d5d4f8f0f3c745e5ebbeaea906acb1e892d8da97c19f3d0f4",
+      "passwordSalt": "ba630d8698054a91a87c39ca2c0c8eed",
+      "createdAt": "2026-12-24T07:54:59.878Z"
+    }
+  ],
+  "customerProfiles": [
+    {
+      "userId": "demo-cust-1",
+      "defaultLocation": "Lusaka (Kabulonga)",
+      "preferredContact": "WhatsApp",
+      "notes": "Demonstration customer account.",
+      "createdAt": "2026-12-05T07:54:59.878Z"
+    },
+    {
+      "userId": "demo-cust-2",
+      "defaultLocation": "Kitwe (Parklands)",
+      "preferredContact": "Phone",
+      "notes": "Demonstration customer account.",
+      "createdAt": "2026-12-14T07:54:59.878Z"
+    }
+  ],
+  "providerProfiles": [
+    {
+      "userId": "demo-prov-1",
+      "businessName": "SunGrid Power & CCTV (Demo)",
+      "contactPerson": "Kelvin Phiri",
+      "businessType": "Limited Company",
+      "serviceCategoryIds": [
+        "cat-solar-cctv"
+      ],
+      "servicesOffered": [
+        "Solar Installation",
+        "Solar Maintenance",
+        "CCTV Installation",
+        "CCTV Maintenance"
+      ],
+      "location": "Lusaka",
+      "coverageAreas": [
+        "Lusaka",
+        "Chilanga",
+        "Kafue",
+        "Kabwe"
+      ],
+      "description": "Certified solar backup and HD surveillance installation crew serving residential and SME clients.",
+      "qualifications": "ERB Solar PV Certified · 7 years experience",
+      "nrcOrRegNumber": "PACRA-DEMO-10284",
+      "approvalStatus": "approved",
+      "logoUrl": "",
+      "documents": [],
+      "defaultCommissionType": "percentage",
+      "defaultCommissionValue": 10,
+      "isDemo": true,
+      "createdAt": "2026-11-19T07:54:59.878Z",
+      "updatedAt": "2026-11-21T07:54:59.878Z"
+    },
+    {
+      "userId": "demo-prov-2",
+      "businessName": "BrightHome Care & Technical (Demo)",
+      "contactPerson": "Thandiwe Lungu",
+      "businessType": "Sole Proprietorship",
+      "serviceCategoryIds": [
+        "cat-domestic",
+        "cat-construction"
+      ],
+      "servicesOffered": [
+        "House Cleaning",
+        "Plumbing",
+        "Electrical Installation",
+        "Maintenance & Repairs"
+      ],
+      "location": "Lusaka",
+      "coverageAreas": [
+        "Lusaka",
+        "Ndola",
+        "Kitwe"
+      ],
+      "description": "Multi-service property care and residential maintenance specialists focused on punctual, neat delivery.",
+      "qualifications": "TEVETA Trade Certified · 5 years experience",
+      "nrcOrRegNumber": "NRC-DEMO-209184/10/1",
+      "approvalStatus": "approved",
+      "logoUrl": "",
+      "documents": [],
+      "defaultCommissionType": "percentage",
+      "defaultCommissionValue": 12,
+      "isDemo": true,
+      "createdAt": "2026-11-27T07:54:59.878Z",
+      "updatedAt": "2026-11-29T07:54:59.878Z"
+    },
+    {
+      "userId": "demo-prov-3",
+      "businessName": "Copperbelt Guard & Events (Demo)",
+      "contactPerson": "Bwalya Mumba",
+      "businessType": "Limited Company",
+      "serviceCategoryIds": [
+        "cat-security",
+        "cat-events"
+      ],
+      "servicesOffered": [
+        "Security Guards",
+        "Event Security",
+        "Event Ushers"
+      ],
+      "location": "Kitwe",
+      "coverageAreas": [
+        "Kitwe",
+        "Ndola",
+        "Chingola"
+      ],
+      "description": "Pending application for licensed event security personnel and corporate ushers.",
+      "qualifications": "Security License Pending Review · 6 years experience",
+      "nrcOrRegNumber": "PACRA-DEMO-99321",
+      "approvalStatus": "pending",
+      "logoUrl": "",
+      "documents": [],
+      "defaultCommissionType": "percentage",
+      "defaultCommissionValue": 10,
+      "isDemo": true,
+      "createdAt": "2026-12-24T07:54:59.878Z",
+      "updatedAt": "2026-12-24T07:54:59.878Z"
+    }
+  ],
+  "serviceCategories": [
+    {
+      "id": "cat-domestic",
+      "code": "A",
+      "name": "Domestic & Household Services",
+      "slug": "domestic-household",
+      "description": "Dependable home cleaning, housekeeping, childcare, caregiving, and gardening through vetted domestic service providers.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "visualTheme": "photo",
+      "visible": true,
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "cat-security",
+      "code": "B",
+      "name": "Security Services",
+      "slug": "security-services",
+      "description": "Registered guards, event crowd management, and private residential or commercial security coordination.",
+      "imageUrl": "",
+      "visualTheme": "security",
+      "visible": true,
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "cat-construction",
+      "code": "C",
+      "name": "Construction & Technical Services",
+      "slug": "construction-technical",
+      "description": "Skilled tradespeople for plumbing, electrical work, painting, carpentry, building repairs, and site labour.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "visualTheme": "photo",
+      "visible": true,
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "cat-solar-cctv",
+      "code": "D",
+      "name": "CCTV & Solar Solutions",
+      "slug": "cctv-solar",
+      "description": "End-to-end solar backup power, inverter maintenance, and high-definition CCTV surveillance installations.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "visualTheme": "photo",
+      "visible": true,
+      "featured": true,
+      "sortOrder": 4
+    },
+    {
+      "id": "cat-events",
+      "code": "E",
+      "name": "Events & Entertainment",
+      "slug": "events-entertainment",
+      "description": "Polished ushers, corporate hosts, photographers, videographers, models, and makeup artists for seamless occasions.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "visualTheme": "photo",
+      "visible": true,
+      "featured": true,
+      "sortOrder": 5
+    },
+    {
+      "id": "cat-creative",
+      "code": "F",
+      "name": "Creative & Business Services",
+      "slug": "creative-business",
+      "description": "Brand identity, graphic design, marketing campaigns, business consultancy, and digital growth execution.",
+      "imageUrl": "",
+      "visualTheme": "creative",
+      "visible": true,
+      "featured": false,
+      "sortOrder": 6
+    }
+  ],
+  "services": [
+    {
+      "id": "srv-dom-1",
+      "categoryId": "cat-domestic",
+      "slug": "house-cleaning",
+      "title": "House Cleaning",
+      "shortSummary": "Thorough residential deep cleaning, move-in prep, and recurring upkeep.",
+      "description": "Our registered cleaning teams deliver spotless kitchens, bathrooms, upholstery, and living spaces using safe, effective methods suited to modern homes.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Vetted domestic cleaning professionals",
+        "Flexible one-off or weekly schedules",
+        "Supervised quality checklist"
+      ],
+      "expectations": [
+        "Confirm home size and priority rooms",
+        "Provider dispatched on your preferred date",
+        "Adrisah checks in after completion"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange house cleaning?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-dom-2",
+      "categoryId": "cat-domestic",
+      "slug": "house-helpers",
+      "title": "House Helpers",
+      "shortSummary": "Trustworthy part-time or live-in household assistants for busy families.",
+      "description": "Find dependable domestic assistance matched carefully to your family routine, household rules, and location across Zambia.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Background-checked candidates",
+        "Reference verification before placement",
+        "Coordinator support during settling-in"
+      ],
+      "expectations": [
+        "Share household duties and hours",
+        "Coordinator shortlists suitable helpers",
+        "Supervised start and placement confirmation"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange house helpers?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-dom-3",
+      "categoryId": "cat-domestic",
+      "slug": "babysitting",
+      "title": "Babysitting",
+      "shortSummary": "Caring, vetted childminders for evenings, weekends, and workdays.",
+      "description": "Rest easy with responsible babysitters vetted for patience, reliability, and child-safety awareness.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Attentive, verified caregivers",
+        "Emergency-ready communication",
+        "Short-term or recurring bookings"
+      ],
+      "expectations": [
+        "Share ages, schedule, and special notes",
+        "Caregiver matched by Adrisah team",
+        "Direct confirmation prior to arrival"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange babysitting?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-dom-4",
+      "categoryId": "cat-domestic",
+      "slug": "caregiving",
+      "title": "Caregiving",
+      "shortSummary": "Compassionate home care assistance for elderly or recovering family members.",
+      "description": "Support loved ones at home with dignified assistance covering companionship, daily routines, meal prep, and mobility support.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Trained, empathetic care providers",
+        "Respectful household conduct",
+        "Consistent care coordination"
+      ],
+      "expectations": [
+        "Confidential care needs consultation",
+        "Matching with experienced caregiver",
+        "Ongoing progress check-ins"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange caregiving?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "srv-dom-5",
+      "categoryId": "cat-domestic",
+      "slug": "gardening",
+      "title": "Gardening",
+      "shortSummary": "Lawn mowing, landscaping, trimming, and routine outdoor maintenance.",
+      "description": "Keep residential yards, estates, and office grounds neat and vibrant year-round with reliable gardening teams.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Lawn, hedge, and bed maintenance",
+        "Seasonal cleanup and waste removal",
+        "Scheduled upkeep options"
+      ],
+      "expectations": [
+        "Share yard size and maintenance goals",
+        "Quotation confirmed before arrival",
+        "Inspection on job completion"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange gardening?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "srv-dom-6",
+      "categoryId": "cat-domestic",
+      "slug": "general-domestic-assistance",
+      "title": "General Domestic Assistance",
+      "shortSummary": "Errand running, home organizing, laundry care, and move-day help.",
+      "description": "Tackle demanding household weeks with versatile, trustworthy domestic helpers dispatched when you need extra hands.",
+      "imageUrl": "/src/assets/images/service_domestic_care_1798517557600.jpg",
+      "benefits": [
+        "Multi-task household support",
+        "Same-week scheduling available",
+        "Clear task checklist"
+      ],
+      "expectations": [
+        "List tasks and preferred hours",
+        "Assigned provider confirmed via dashboard",
+        "Completion sign-off through Adrisah"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange general domestic assistance?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 6
+    },
+    {
+      "id": "srv-sec-1",
+      "categoryId": "cat-security",
+      "slug": "security-guards",
+      "title": "Security Guards",
+      "shortSummary": "Trained day and night guards for residences, offices, and sites.",
+      "description": "Protect homes, shops, warehouses, and construction sites with registered security firms vetted for discipline and reporting standards.",
+      "imageUrl": "",
+      "benefits": [
+        "Licensed partner security providers",
+        "Shift handover and supervision",
+        "Incident reporting protocols"
+      ],
+      "expectations": [
+        "Site security brief and shift requirements",
+        "Formal quotation from matched firm",
+        "Deployment oversight and check-ins"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange security guards?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-sec-2",
+      "categoryId": "cat-security",
+      "slug": "event-security",
+      "title": "Event Security",
+      "shortSummary": "Orderly access control, parking management, and guest safety.",
+      "description": "Ensure weddings, concerts, corporate summits, and launches run peacefully with courteous yet vigilant event security teams.",
+      "imageUrl": "",
+      "benefits": [
+        "Guest screening and crowd control",
+        "VIP and perimeter protection",
+        "Calm, professional presence"
+      ],
+      "expectations": [
+        "Share venue size and guest estimate",
+        "Dedicated team size recommended",
+        "Post-event debrief via Adrisah"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange event security?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-sec-3",
+      "categoryId": "cat-security",
+      "slug": "private-security-arrangements",
+      "title": "Private Security Arrangements",
+      "shortSummary": "Bespoke executive escort, travel, and short-term property protection.",
+      "description": "Discreet, coordinated private security arrangements handled strictly through vetted licensed partners.",
+      "imageUrl": "",
+      "benefits": [
+        "Confidential request handling",
+        "Tailored risk coverage",
+        "Direct Adrisah coordination"
+      ],
+      "expectations": [
+        "Private consultation with our desk",
+        "Proposal prepared securely",
+        "Confirmed assignment and scheduling"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange private security arrangements?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-con-1",
+      "categoryId": "cat-construction",
+      "slug": "general-construction-labour",
+      "title": "General Construction Labour",
+      "shortSummary": "Masons, tilers, site helpers, and skilled building crews.",
+      "description": "Keep renovations, extensions, and commercial builds on schedule with reliable, supervised construction labour.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Experienced building crews",
+        "Clear daily or project scope",
+        "Safety-minded work ethic"
+      ],
+      "expectations": [
+        "Share site location and work scope",
+        "Quotation approved before mobilization",
+        "Milestone verification by Adrisah"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange general construction labour?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-con-2",
+      "categoryId": "cat-construction",
+      "slug": "plumbing",
+      "title": "Plumbing",
+      "shortSummary": "Leak repairs, pipe installations, geysers, boreholes, and bathroom fittings.",
+      "description": "Fast, clean solutions for residential and commercial plumbing issues delivered by competent local plumbers.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Accurate fault diagnosis",
+        "Quality pipe and fixture workmanship",
+        "Emergency and planned repairs"
+      ],
+      "expectations": [
+        "Describe the fault or installation plan",
+        "Matched plumber visits and quotes",
+        "Work completed and confirmed"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange plumbing?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-con-3",
+      "categoryId": "cat-construction",
+      "slug": "electrical-installation",
+      "title": "Electrical Installation",
+      "shortSummary": "Wiring, DB boards, lighting, socket upgrades, and fault finding.",
+      "description": "Protect your property with compliant electrical installations and diagnostics carried out by qualified electricians.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Safety-first wiring practices",
+        "Residential and commercial capacity",
+        "Testing before handover"
+      ],
+      "expectations": [
+        "Outline electrical work or fault symptoms",
+        "Qualified technician assigned",
+        "Safety check and job confirmation"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange electrical installation?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-con-4",
+      "categoryId": "cat-construction",
+      "slug": "painting",
+      "title": "Painting",
+      "shortSummary": "Interior, exterior, decorative finishes, and waterproofing coats.",
+      "description": "Refresh homes, offices, and complexes with crisp surface preparation, even finishes, and tidy cleanup.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Clean prep and masking",
+        "Durable interior and exterior paints",
+        "On-time room turnover"
+      ],
+      "expectations": [
+        "Share square meterage or room count",
+        "Site check and paint quotation",
+        "Final walkthrough confirmation"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange painting?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "srv-con-5",
+      "categoryId": "cat-construction",
+      "slug": "carpentry",
+      "title": "Carpentry",
+      "shortSummary": "Custom cabinetry, doors, roofing trusses, decking, and repairs.",
+      "description": "Skilled woodworking and structural carpentry tailored to homes, retail fit-outs, and offices.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Precision measurements and joinery",
+        "New builds and restoration work",
+        "Quality material guidance"
+      ],
+      "expectations": [
+        "Share dimensions or reference photos",
+        "Matched carpenter provides estimate",
+        "Delivery and fit verification"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange carpentry?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "srv-con-6",
+      "categoryId": "cat-construction",
+      "slug": "maintenance-repairs",
+      "title": "Maintenance & Repairs",
+      "shortSummary": "All-round handyman upkeep for landlords, offices, and homeowners.",
+      "description": "Resolve everyday building wear—locks, hinges, ceilings, gutters, and minor fixes—through one reliable request.",
+      "imageUrl": "/src/assets/images/service_construction_tech_1798517557184.jpg",
+      "benefits": [
+        "Multi-trade convenience",
+        "Ideal for property managers",
+        "Documented completion history"
+      ],
+      "expectations": [
+        "List repairs with optional photos",
+        "Technician dispatched on schedule",
+        "Signed completion log"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange maintenance & repairs?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 6
+    },
+    {
+      "id": "srv-sol-1",
+      "categoryId": "cat-solar-cctv",
+      "slug": "cctv-installation",
+      "title": "CCTV Installation",
+      "shortSummary": "HD IP cameras, remote phone viewing, NVR setup, and perimeter cabling.",
+      "description": "Gain reliable visibility over your home, shop, or office with neatly wired surveillance systems configured for mobile monitoring.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "benefits": [
+        "Clear night-vision cameras",
+        "Mobile app remote access setup",
+        "Clean concealed cabling"
+      ],
+      "expectations": [
+        "Site walkthrough and camera count",
+        "Written equipment and install quote",
+        "Commissioning and phone demo"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange cctv installation?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-sol-2",
+      "categoryId": "cat-solar-cctv",
+      "slug": "cctv-maintenance",
+      "title": "CCTV Maintenance",
+      "shortSummary": "Camera troubleshooting, hard drive upgrades, lens cleaning, and repositioning.",
+      "description": "Restore peak recording clarity and uptime on existing security camera systems without costly full replacements.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "benefits": [
+        "Fast fault diagnostics",
+        "Storage and network optimization",
+        "Preventive checkups"
+      ],
+      "expectations": [
+        "Share current system symptoms",
+        "Technician inspects and advises",
+        "Testing and handover confirmation"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange cctv maintenance?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-sol-3",
+      "categoryId": "cat-solar-cctv",
+      "slug": "solar-installation",
+      "title": "Solar Installation",
+      "shortSummary": "Hybrid inverters, lithium batteries, rooftop arrays, and load balancing.",
+      "description": "Beat power interruptions with properly sized residential and commercial solar backup installations engineered for Zambian sunshine.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "benefits": [
+        "Correct load assessment",
+        "Clean surge-protected wiring",
+        "Battery longevity optimization"
+      ],
+      "expectations": [
+        "Share appliance load and roof type",
+        "System sizing and formal quotation",
+        "Installation, testing, and training"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange solar installation?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-sol-4",
+      "categoryId": "cat-solar-cctv",
+      "slug": "solar-maintenance",
+      "title": "Solar Maintenance",
+      "shortSummary": "Panel cleaning, inverter diagnostics, battery health checks, and upgrades.",
+      "description": "Protect your solar investment with routine servicing that maintains peak charging efficiency and safe operation.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "benefits": [
+        "Higher daily energy yield",
+        "Early fault detection",
+        "Safe roof inspection"
+      ],
+      "expectations": [
+        "Provide system capacity and issue",
+        "Technician schedules inspection",
+        "Performance summary after service"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange solar maintenance?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "srv-sol-5",
+      "categoryId": "cat-solar-cctv",
+      "slug": "technical-consultations",
+      "title": "Technical Consultations",
+      "shortSummary": "Site audits, energy sizing plans, and security layout recommendations.",
+      "description": "Make confident infrastructure decisions before purchasing equipment with independent technical assessments.",
+      "imageUrl": "/src/assets/images/service_solar_cctv_1798517556825.jpg",
+      "benefits": [
+        "Objective load and coverage plans",
+        "Avoid overspending on hardware",
+        "Written recommendation summary"
+      ],
+      "expectations": [
+        "Book preferred consultation date",
+        "Specialist assesses site remotely or in person",
+        "Receive actionable brief via Adrisah"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange technical consultations?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "srv-evt-1",
+      "categoryId": "cat-events",
+      "slug": "event-ushers",
+      "title": "Event Ushers",
+      "shortSummary": "Courteous, well-groomed ushers for weddings, summits, and launches.",
+      "description": "Create an effortless guest welcome with coordinated ushers experienced in seating, registration, and protocol support.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Smart corporate or traditional attire",
+        "Punctual briefing before doors open",
+        "Bilingual communication options"
+      ],
+      "expectations": [
+        "Share event date, venue, and dress code",
+        "Adrisah coordinates usher team",
+        "On-time arrival and supervision"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange event ushers?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": true,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-evt-2",
+      "categoryId": "cat-events",
+      "slug": "models",
+      "title": "Models",
+      "shortSummary": "Brand ambassadors, runway talent, and commercial campaign models.",
+      "description": "Elevate product launches, fashion showcases, and exhibitions with poised, reliable talent vetted by our agency network.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Professional portfolios and briefings",
+        "Punctual shoot or event attendance",
+        "Clear usage terms"
+      ],
+      "expectations": [
+        "Specify campaign type and schedule",
+        "Shortlist managed by coordinator",
+        "Booking confirmed via Adrisah"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange models?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-evt-3",
+      "categoryId": "cat-events",
+      "slug": "event-assistants",
+      "title": "Event Assistants",
+      "shortSummary": "Logistics runners, registration desk staff, and backstage support.",
+      "description": "Ensure every cue, gift bag, and guest check-in happens smoothly behind the scenes.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Hands-on operational agility",
+        "Calm under live event pressure",
+        "Flexible day rates"
+      ],
+      "expectations": [
+        "Share run-of-show and duties",
+        "Assigned team confirmed early",
+        "Post-event completion review"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange event assistants?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-evt-4",
+      "categoryId": "cat-events",
+      "slug": "photography",
+      "title": "Photography",
+      "shortSummary": "Corporate conferences, portraits, weddings, and commercial product shoots.",
+      "description": "Capture crisp, well-lit moments that represent your brand or family occasion with lasting polish.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Edited high-resolution galleries",
+        "Backup lighting and gear",
+        "Predictable delivery timelines"
+      ],
+      "expectations": [
+        "Share event schedule and shot list",
+        "Photographer assigned via Adrisah",
+        "Digital gallery delivery confirmed"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange photography?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "srv-evt-5",
+      "categoryId": "cat-events",
+      "slug": "videography",
+      "title": "Videography",
+      "shortSummary": "Event highlights, promotional reels, interviews, and documentary coverage.",
+      "description": "Tell compelling stories with stabilized video, clean audio capture, and sharp post-production editing.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Broadcast-grade audio & visuals",
+        "Social-ready highlight edits",
+        "Structured revision round"
+      ],
+      "expectations": [
+        "Outline video objective and duration",
+        "Production crew matched and quoted",
+        "Final master delivery confirmation"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange videography?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 5
+    },
+    {
+      "id": "srv-evt-6",
+      "categoryId": "cat-events",
+      "slug": "makeup-services",
+      "title": "Makeup Services",
+      "shortSummary": "Bridal, editorial, corporate headshots, and glam makeup artistry.",
+      "description": "Look camera-ready and confident for weddings, galas, and media appearances with hygienic, experienced makeup artists.",
+      "imageUrl": "/src/assets/images/service_events_creative_1798517558100.jpg",
+      "benefits": [
+        "Skin-tone tailored artistry",
+        "Clean sanitized kits",
+        "On-location convenience"
+      ],
+      "expectations": [
+        "Share occasion date and group size",
+        "Artist availability confirmed",
+        "Relaxed on-time appointment"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange makeup services?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 6
+    },
+    {
+      "id": "srv-cre-1",
+      "categoryId": "cat-creative",
+      "slug": "graphic-design",
+      "title": "Graphic Design",
+      "shortSummary": "Corporate profiles, flyers, pitch decks, packaging, and social visuals.",
+      "description": "Communicate professionally across print and digital channels with sharp design delivered through vetted creative specialists.",
+      "imageUrl": "",
+      "benefits": [
+        "Print-ready and digital exports",
+        "Brand-consistent typography",
+        "Fast feedback cycles"
+      ],
+      "expectations": [
+        "Submit brief and brand assets",
+        "Designer assigned and quoted",
+        "Final editable files delivered"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange graphic design?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 1
+    },
+    {
+      "id": "srv-cre-2",
+      "categoryId": "cat-creative",
+      "slug": "branding",
+      "title": "Branding",
+      "shortSummary": "Logo systems, visual identity guidelines, stationery, and rebrands.",
+      "description": "Build an unmistakable corporate identity that earns immediate trust from Zambian customers and partners.",
+      "imageUrl": "",
+      "benefits": [
+        "Strategic identity direction",
+        "Cohesive color and font systems",
+        "Practical usage guidelines"
+      ],
+      "expectations": [
+        "Share company vision and audience",
+        "Milestone concept reviews",
+        "Complete brand kit handover"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange branding?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 2
+    },
+    {
+      "id": "srv-cre-3",
+      "categoryId": "cat-creative",
+      "slug": "business-consultancy",
+      "title": "Business Consultancy",
+      "shortSummary": "Operations reviews, business plans, compliance prep, and growth advisory.",
+      "description": "Partner with experienced consultants who help SMEs tighten processes, structure finances, and win larger contracts.",
+      "imageUrl": "",
+      "benefits": [
+        "Practical Zambia-market insight",
+        "Structured action plans",
+        "Confidential handling"
+      ],
+      "expectations": [
+        "Outline your current business goals",
+        "Matched consultant scoping call",
+        "Written recommendations delivered"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange business consultancy?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 3
+    },
+    {
+      "id": "srv-cre-4",
+      "categoryId": "cat-creative",
+      "slug": "marketing-support",
+      "title": "Marketing Support",
+      "shortSummary": "Social media campaigns, content calendars, copywriting, and lead funnels.",
+      "description": "Reach more buyers consistently with targeted digital and local marketing campaigns coordinated end-to-end.",
+      "imageUrl": "",
+      "benefits": [
+        "Measurable campaign objectives",
+        "Clear monthly deliverables",
+        "Dedicated creative oversight"
+      ],
+      "expectations": [
+        "Define target audience and budget",
+        "Campaign roadmap approved",
+        "Performance summary reporting"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange marketing support?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 4
+    },
+    {
+      "id": "srv-cre-5",
+      "categoryId": "cat-creative",
+      "slug": "digital-services",
+      "title": "Digital Services",
+      "shortSummary": "Company websites, Google Business setup, email suites, and digital tools.",
+      "description": "Establish a credible online presence that makes it easy for customers to find, trust, and contact your business.",
+      "imageUrl": "",
+      "benefits": [
+        "Mobile-first execution",
+        "Clean SEO foundations",
+        "Training and handover support"
+      ],
+      "expectations": [
+        "Share digital requirements",
+        "Project quote confirmed via Adrisah",
+        "Testing, launch, and sign-off"
+      ],
+      "locations": [
+        "Lusaka",
+        "Kitwe",
+        "Ndola",
+        "Livingstone",
+        "Kabwe",
+        "Chingola",
+        "Solwezi"
+      ],
+      "faqs": [
+        {
+          "question": "How does Adrisah Solutions arrange digital services?",
+          "answer": "Submit your request with location, schedule, and brief details. Our team reviews it, matches a vetted registered provider, confirms availability, and shares a quotation before work starts."
+        },
+        {
+          "question": "Can I speak with the coordinator before confirming?",
+          "answer": "Yes. Every request is managed by an Adrisah coordinator who confirms scope, timeline, and terms with you before releasing provider assignment details."
+        }
+      ],
+      "visible": true,
+      "featured": false,
+      "sortOrder": 5
+    }
+  ],
+  "serviceRequests": [
+    {
+      "id": "demo-req-1",
+      "referenceNumber": "ADR-000001",
+      "customerUserId": "demo-cust-1",
+      "customerName": "Chanda Mulenga (Demo)",
+      "phone": "+260 97 000 1001",
+      "email": "chanda.mulenga@demo.adrisah.zm",
+      "categoryId": "cat-solar-cctv",
+      "serviceId": "srv-sol-3",
+      "location": "Lusaka — Kabulonga",
+      "preferredDate": "2026-12-17",
+      "preferredTime": "09:00",
+      "description": "5kVA hybrid solar backup installation with lithium battery for a 3-bedroom house.",
+      "attachments": [],
+      "status": "COMPLETED",
+      "internalNotes": "Demo completed job illustrating 10% commission settlement.",
+      "releaseProviderToCustomer": true,
+      "isDemo": true,
+      "createdAt": "2026-12-11T07:54:59.878Z",
+      "updatedAt": "2026-12-19T07:54:59.878Z"
+    },
+    {
+      "id": "demo-req-2",
+      "referenceNumber": "ADR-000002",
+      "customerUserId": "demo-cust-2",
+      "customerName": "Mwape Banda (Demo)",
+      "phone": "+260 96 000 1002",
+      "email": "mwape.banda@demo.adrisah.zm",
+      "categoryId": "cat-domestic",
+      "serviceId": "srv-dom-1",
+      "location": "Kitwe — Parklands",
+      "preferredDate": "2026-12-27",
+      "preferredTime": "08:30",
+      "description": "Post-renovation deep cleaning for a 4-bedroom home before move-in.",
+      "attachments": [],
+      "status": "IN PROGRESS",
+      "internalNotes": "Assigned to BrightHome Care & Technical (Demo).",
+      "releaseProviderToCustomer": true,
+      "isDemo": true,
+      "createdAt": "2026-12-23T07:54:59.878Z",
+      "updatedAt": "2026-12-27T07:54:59.878Z"
+    },
+    {
+      "id": "demo-req-3",
+      "referenceNumber": "ADR-000003",
+      "customerUserId": "demo-cust-1",
+      "customerName": "Chanda Mulenga (Demo)",
+      "phone": "+260 97 000 1001",
+      "email": "chanda.mulenga@demo.adrisah.zm",
+      "categoryId": "cat-construction",
+      "serviceId": "srv-con-3",
+      "location": "Lusaka — Roma",
+      "preferredDate": "2027-01-01",
+      "preferredTime": "10:00",
+      "description": "Inspection and surge-protection upgrade on main office DB board.",
+      "attachments": [],
+      "status": "NEW REQUEST",
+      "internalNotes": "Awaiting coordinator review and provider selection.",
+      "releaseProviderToCustomer": false,
+      "isDemo": true,
+      "createdAt": "2026-12-28T07:54:59.878Z",
+      "updatedAt": "2026-12-28T07:54:59.878Z"
+    }
+  ],
+  "providerAssignments": [
+    {
+      "id": "demo-asg-1",
+      "requestId": "demo-req-1",
+      "providerUserId": "demo-prov-1",
+      "assignedByAdminId": "system-seed",
+      "status": "completed",
+      "providerNotes": "Installation and load balancing completed.",
+      "assignedAt": "2026-12-12T07:54:59.878Z",
+      "respondedAt": "2026-12-13T07:54:59.878Z"
+    },
+    {
+      "id": "demo-asg-2",
+      "requestId": "demo-req-2",
+      "providerUserId": "demo-prov-2",
+      "assignedByAdminId": "system-seed",
+      "status": "accepted",
+      "providerNotes": "Crew on site starting kitchen and living area.",
+      "assignedAt": "2026-12-24T07:54:59.878Z",
+      "respondedAt": "2026-12-25T07:54:59.878Z"
+    }
+  ],
+  "quotations": [
+    {
+      "id": "demo-qt-1",
+      "requestId": "demo-req-1",
+      "amountZmw": 2000,
+      "scopeNotes": "Labour & commissioning fee (equipment procured directly by homeowner).",
+      "validUntil": "2026-12-15",
+      "status": "accepted",
+      "createdByAdminId": "system-seed",
+      "createdAt": "2026-12-12T07:54:59.878Z"
+    },
+    {
+      "id": "demo-qt-2",
+      "requestId": "demo-req-2",
+      "amountZmw": 1500,
+      "scopeNotes": "Full deep-clean crew of 3 with eco-friendly supplies.",
+      "validUntil": "2027-01-05",
+      "status": "accepted",
+      "createdByAdminId": "system-seed",
+      "createdAt": "2026-12-24T07:54:59.878Z"
+    }
+  ],
+  "jobRecords": [
+    {
+      "id": "demo-job-1",
+      "requestId": "demo-req-1",
+      "providerUserId": "demo-prov-1",
+      "agreedJobValueZmw": 2000,
+      "completionNotes": "5kVA hybrid inverter commissioned and verified with client.",
+      "completedAt": "2026-12-19T07:54:59.878Z",
+      "confirmedByAdminId": "system-seed",
+      "customerRatingSubmitted": true
+    }
+  ],
+  "commissionSettings": [
+    {
+      "id": "cs-global",
+      "scope": "global",
+      "type": "percentage",
+      "value": 10,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "cs-cat-domestic",
+      "scope": "category",
+      "categoryId": "cat-domestic",
+      "type": "percentage",
+      "value": 12,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    }
+  ],
+  "commissionTransactions": [
+    {
+      "id": "demo-com-1",
+      "requestId": "demo-req-1",
+      "jobRecordId": "demo-job-1",
+      "providerUserId": "demo-prov-1",
+      "serviceValueZmw": 2000,
+      "commissionType": "percentage",
+      "commissionRateOrFixed": 10,
+      "commissionDueZmw": 200,
+      "providerShareZmw": 1800,
+      "amountPaidZmw": 200,
+      "status": "PAID",
+      "isDemo": true,
+      "createdAt": "2026-12-19T07:54:59.878Z",
+      "updatedAt": "2026-12-20T07:54:59.878Z"
+    },
+    {
+      "id": "demo-com-2",
+      "requestId": "demo-req-2",
+      "providerUserId": "demo-prov-2",
+      "serviceValueZmw": 1500,
+      "commissionType": "percentage",
+      "commissionRateOrFixed": 12,
+      "commissionDueZmw": 180,
+      "providerShareZmw": 1320,
+      "amountPaidZmw": 0,
+      "status": "PENDING",
+      "isDemo": true,
+      "createdAt": "2026-12-26T07:54:59.878Z",
+      "updatedAt": "2026-12-26T07:54:59.878Z"
+    }
+  ],
+  "paymentRecords": [
+    {
+      "id": "demo-pay-1",
+      "commissionTransactionId": "demo-com-1",
+      "providerUserId": "demo-prov-1",
+      "amountZmw": 200,
+      "method": "Mobile Money",
+      "transactionReference": "MM-DEMO-884120",
+      "notes": "Demonstration verified mobile money commission receipt.",
+      "verifiedStatus": "VERIFIED",
+      "recordedByUserId": "demo-prov-1",
+      "verifiedByAdminId": "system-seed",
+      "isDemo": true,
+      "createdAt": "2026-12-20T07:54:59.878Z",
+      "verifiedAt": "2026-12-20T07:54:59.878Z"
+    }
+  ],
+  "notifications": [],
+  "customerReviews": [
+    {
+      "id": "demo-rev-1",
+      "requestId": "demo-req-1",
+      "customerUserId": "demo-cust-1",
+      "customerName": "Chanda Mulenga (Demo)",
+      "providerUserId": "demo-prov-1",
+      "serviceTitle": "Solar Installation",
+      "rating": 5,
+      "comment": "Adrisah coordinated everything smoothly from my initial request to final handover. The solar technician arrived on time and left the board spotless.",
+      "isDemo": true,
+      "createdAt": "2026-12-21T07:54:59.878Z"
+    }
+  ],
+  "chatbotKnowledge": [
+    {
+      "id": "kb-1",
+      "topic": "Operating Model",
+      "title": "How Adrisah Solutions Works",
+      "content": "Adrisah Solutions is a Zambian service intermediary company. Customers submit service requests directly to Adrisah. Our administration team reviews the request, identifies a vetted registered independent service provider, assigns the provider, coordinates quotations and completion, and collects an agreed commission from the provider. Customers do not browse or negotiate directly with unvetted providers outside Adrisah.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "kb-2",
+      "topic": "Brand",
+      "title": "Company Identity & Slogan",
+      "content": "Company Name: Adrisah Solutions. Slogan: Innovative Solutions... Better Tomorrow. Positioning: Your One-Stop Solutions Partner. We serve households, businesses, events, and organizations across major Zambian towns including Lusaka, Kitwe, Ndola, Livingstone, Kabwe, Chingola, and Solwezi.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "kb-3",
+      "topic": "Pricing & Quotations",
+      "title": "Pricing Policy",
+      "content": "Adrisah Solutions does not publish fixed prices in advance because each job depends on scope, location, materials, and timing. After you submit a service request, our coordinator reviews your brief and issues a clear quotation before work proceeds. Never invent or guess prices.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "kb-4",
+      "topic": "Payments & Commissions",
+      "title": "Payment & Commission Rules",
+      "content": "Customers may pay assigned providers directly for completed services once terms are agreed. Providers then pay Adrisah Solutions the agreed commission via Mobile Money, Bank Transfer, Cash, or other approved methods. All commission receipts are manually verified by an Adrisah administrator.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "kb-5",
+      "topic": "Providers",
+      "title": "Becoming a Registered Service Provider",
+      "content": "Independent professionals and registered businesses can apply via the Become a Provider page. Applications require business or provider details, services offered, service coverage areas, qualifications, and NRC or PACRA registration information. New accounts start as PENDING APPROVAL until reviewed and approved by the Adrisah administration team. Approved providers only see jobs specifically assigned to them by Adrisah.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    },
+    {
+      "id": "kb-6",
+      "topic": "Service Request Process",
+      "title": "How to Request a Service",
+      "content": "Click \"Request a Service\" anywhere on the site, choose a category and specific service, provide your town/location, preferred date and time, work description, and optional reference images. You will receive a unique tracking reference number such as ADR-000001 and can track progress in your Customer Dashboard.",
+      "active": true,
+      "updatedAt": "2026-12-29T07:54:59.631Z"
+    }
+  ],
+  "adminActivityLogs": [],
+  "contactEnquiries": [],
+  "siteSettings": {
+    "contactPhones": [
+      "0952683929",
+      "0950105569"
+    ],
+    "contactEmail": "adrisahsolutions@gmail.com",
+    "whatsappNumber": "+260952683929",
+    "officeAddress": "Lusaka, Zambia",
+    "businessHours": "Monday – Saturday, 08:00 – 17:30 CAT",
+    "socialLinks": {
+      "facebook": "",
+      "instagram": "",
+      "linkedin": ""
+    },
+    "companyIntro": "Adrisah Solutions is a technology-enabled Zambian service intermediary connecting homes and organizations with vetted independent specialists—coordinated from enquiry to completion under one trusted roof.",
+    "missionStatement": "To simplify access to reliable services across Zambia while creating consistent, structured opportunities for skilled independent providers."
+  }
+}

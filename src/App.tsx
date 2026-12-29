@@ -72,6 +72,7 @@ export default function App() {
   const [dashboardRefresh, setDashboardRefresh] = useState(0);
   const [assistantOpen, setAssistantOpen] = useState(false);
   const [showIntro, setShowIntro] = useState(true);
+  const [requestSubmittedInModal, setRequestSubmittedInModal] = useState(false);
 
   async function loadCatalog() {
     setCatalogError('');
@@ -123,6 +124,7 @@ export default function App() {
 
   function handleOpenRequestModal(categoryId?: string, serviceId?: string) {
     setRequestPreset({ categoryId, serviceId });
+    setRequestSubmittedInModal(false);
     setRequestModalOpen(true);
   }
 
@@ -330,11 +332,13 @@ export default function App() {
           onAuthSuccess={(u) => setUser(u)}
           onClose={() => {
             setRequestModalOpen(false);
-            if (user?.role === 'customer') {
+            if (requestSubmittedInModal && user?.role === 'customer') {
               navigate('customer-dashboard');
             }
+            setRequestSubmittedInModal(false);
           }}
           onRequestCreated={() => {
+            setRequestSubmittedInModal(true);
             setDashboardRefresh((n) => n + 1);
           }}
         />

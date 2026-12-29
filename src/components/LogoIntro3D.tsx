@@ -1,4 +1,4 @@
-import { useEffect, useState, type CSSProperties } from 'react';
+import { useEffect, useRef, useState, type CSSProperties } from 'react';
 
 interface LogoIntro3DProps {
   onFinish: () => void;
@@ -118,6 +118,19 @@ function AdrisahEmblemLayer({
 
 export function LogoIntro3D({ onFinish }: LogoIntro3DProps) {
   const [leaving, setLeaving] = useState(false);
+  const onFinishRef = useRef(onFinish);
+  const finishedRef = useRef(false);
+  const skipTimerRef = useRef<number | null>(null);
+
+  useEffect(() => {
+    onFinishRef.current = onFinish;
+  }, [onFinish]);
+
+  function finishOnce() {
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    onFinishRef.current();
+  }
 
   useEffect(() => {
     const prefersReduced =
@@ -132,18 +145,24 @@ export function LogoIntro3D({ onFinish }: LogoIntro3DProps) {
     }, holdMs);
 
     const complete = window.setTimeout(() => {
-      onFinish();
+      finishOnce();
     }, holdMs + fadeMs);
 
     return () => {
       window.clearTimeout(startExit);
       window.clearTimeout(complete);
+      if (skipTimerRef.current !== null) {
+        window.clearTimeout(skipTimerRef.current);
+      }
     };
-  }, [onFinish]);
+  }, []);
 
   function handleSkip() {
     setLeaving(true);
-    window.setTimeout(onFinish, 320);
+    if (skipTimerRef.current !== null) {
+      window.clearTimeout(skipTimerRef.current);
+    }
+    skipTimerRef.current = window.setTimeout(finishOnce, 320);
   }
 
   return (

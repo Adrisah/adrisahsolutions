@@ -35,8 +35,6 @@ const LOCAL_HERO_FALLBACK =
 
 function CategoryIcon({ slug }: { slug: string }) {
   switch (slug) {
-    case 'recruitment-hr':
-      return <Users className="h-9 w-9 text-[#003580]" strokeWidth={2} />;
     case 'domestic-household':
       return <Home className="h-9 w-9 text-[#003580]" strokeWidth={2} />;
     case 'security-services':
@@ -199,8 +197,8 @@ export function HomePage({
             <span aria-hidden="true" className="h-px w-16 bg-[#003580]/30 sm:w-28" />
           </div>
 
-          <div className="mt-7 grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-7">
-            {categories.slice(0, 7).map((cat) => (
+          <div className="mt-7 grid grid-cols-2 gap-3.5 sm:grid-cols-3 lg:grid-cols-6">
+            {categories.slice(0, 6).map((cat) => (
               <button
                 key={cat.id}
                 type="button"
@@ -212,7 +210,6 @@ export function HomePage({
                 </div>
                 <h3 className="mt-3 font-display text-[13px] leading-snug font-bold text-[#062559]">
                   {cat.name
-                    .replace(' & Human Resources', ' & Talent Agency')
                     .replace(' & Household Services', ' Services')
                     .replace(' & Technical Services', ' Support')
                     .replace(' & Business Services', ' & Media Services')}

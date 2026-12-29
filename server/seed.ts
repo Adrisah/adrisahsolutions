@@ -1,7 +1,6 @@
 import type { DatabaseState } from '../src/shared/types.ts';
 import crypto from 'node:crypto';
 
-const IMG_HERO_RECRUIT = '/src/assets/images/service_recruitment_hr_1798517556923.jpg';
 const IMG_DOMESTIC = '/src/assets/images/service_domestic_care_1798517557600.jpg';
 const IMG_CONSTRUCTION = '/src/assets/images/service_construction_tech_1798517557184.jpg';
 const IMG_SOLAR_CCTV = '/src/assets/images/service_solar_cctv_1798517556825.jpg';
@@ -29,20 +28,8 @@ export function createInitialSeedState(): DatabaseState {
 
   const categories = [
     {
-      id: 'cat-hr',
-      code: 'A',
-      name: 'Recruitment & Human Resources',
-      slug: 'recruitment-hr',
-      description: 'Structured talent sourcing, vetting, and temporary or permanent staffing coordinated for Zambian businesses and households.',
-      imageUrl: IMG_HERO_RECRUIT,
-      visualTheme: 'photo' as const,
-      visible: true,
-      featured: true,
-      sortOrder: 1,
-    },
-    {
       id: 'cat-domestic',
-      code: 'B',
+      code: 'A',
       name: 'Domestic & Household Services',
       slug: 'domestic-household',
       description: 'Dependable home cleaning, housekeeping, childcare, caregiving, and gardening through vetted domestic service providers.',
@@ -50,11 +37,11 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'photo' as const,
       visible: true,
       featured: true,
-      sortOrder: 2,
+      sortOrder: 1,
     },
     {
       id: 'cat-security',
-      code: 'C',
+      code: 'B',
       name: 'Security Services',
       slug: 'security-services',
       description: 'Registered guards, event crowd management, and private residential or commercial security coordination.',
@@ -62,11 +49,11 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'security' as const,
       visible: true,
       featured: true,
-      sortOrder: 3,
+      sortOrder: 2,
     },
     {
       id: 'cat-construction',
-      code: 'D',
+      code: 'C',
       name: 'Construction & Technical Services',
       slug: 'construction-technical',
       description: 'Skilled tradespeople for plumbing, electrical work, painting, carpentry, building repairs, and site labour.',
@@ -74,11 +61,11 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'photo' as const,
       visible: true,
       featured: true,
-      sortOrder: 4,
+      sortOrder: 3,
     },
     {
       id: 'cat-solar-cctv',
-      code: 'E',
+      code: 'D',
       name: 'CCTV & Solar Solutions',
       slug: 'cctv-solar',
       description: 'End-to-end solar backup power, inverter maintenance, and high-definition CCTV surveillance installations.',
@@ -86,11 +73,11 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'photo' as const,
       visible: true,
       featured: true,
-      sortOrder: 5,
+      sortOrder: 4,
     },
     {
       id: 'cat-events',
-      code: 'F',
+      code: 'E',
       name: 'Events & Entertainment',
       slug: 'events-entertainment',
       description: 'Polished ushers, corporate hosts, photographers, videographers, models, and makeup artists for seamless occasions.',
@@ -98,11 +85,11 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'photo' as const,
       visible: true,
       featured: true,
-      sortOrder: 6,
+      sortOrder: 5,
     },
     {
       id: 'cat-creative',
-      code: 'G',
+      code: 'F',
       name: 'Creative & Business Services',
       slug: 'creative-business',
       description: 'Brand identity, graphic design, marketing campaigns, business consultancy, and digital growth execution.',
@@ -110,7 +97,7 @@ export function createInitialSeedState(): DatabaseState {
       visualTheme: 'creative' as const,
       visible: true,
       featured: false,
-      sortOrder: 7,
+      sortOrder: 6,
     },
   ];
 
@@ -153,14 +140,7 @@ export function createInitialSeedState(): DatabaseState {
   });
 
   const services = [
-    // A. Recruitment & HR
-    makeService('srv-hr-1', 'cat-hr', 'recruitment-assistance', 'Recruitment Assistance', 'Structured shortlisting and interview coordination for permanent roles.', 'Adrisah Solutions connects employers with vetted HR and recruitment specialists who handle role profiling, candidate screening, and interview scheduling tailored to Zambian labour standards.', IMG_HERO_RECRUIT, ['Pre-screened local candidates', 'Structured reference checks', 'Single point of coordination'], ['Role brief review with our desk', 'Shortlist delivery through Adrisah', 'Interview coordination and onboarding follow-up'], 1, true),
-    makeService('srv-hr-2', 'cat-hr', 'staff-sourcing', 'Staff Sourcing', 'Fast access to reliable personnel across offices, retail, and operations.', 'Whether replacing key team members or opening a new branch, our network sources qualified applicants matching your technical and cultural requirements.', IMG_HERO_RECRUIT, ['Multi-sector candidate network', 'Reduced hiring turnaround', 'Verified contact and ID screening'], ['Define headcount and skills needed', 'Receive vetted profiles from our team', 'Select candidates for final review'], 2),
-    makeService('srv-hr-3', 'cat-hr', 'general-workers', 'General Workers', 'Dependable warehouse, logistics, site, and operational support staff.', 'Access vetted general workers for loading, stocktaking, facility upkeep, and day-to-day commercial support coordinated cleanly by Adrisah.', IMG_HERO_RECRUIT, ['Reliable shift coverage', 'Documented work histories', 'Flexible contract windows'], ['Share shift schedule and site location', 'Coordinator assigns suitable personnel', 'Ongoing attendance follow-up'], 3),
-    makeService('srv-hr-4', 'cat-hr', 'skilled-workers', 'Skilled Workers', 'Certified trades, drivers, technicians, and specialist office staff.', 'From qualified artisans to accounting clerks and heavy-duty drivers, we connect your business with experienced Zambian professionals.', IMG_HERO_RECRUIT, ['Trade and competency checks', 'Transparent engagement terms', 'Direct coordinator oversight'], ['Submit required certifications and duties', 'Matched with qualified registered specialists', 'Placement confirmation via Adrisah'], 4),
-    makeService('srv-hr-5', 'cat-hr', 'temporary-staffing', 'Temporary Staffing', 'Short-term workforce solutions for peak seasons, audits, and projects.', 'Scale up smoothly during inventory counts, conferences, or leave cover without long-term administrative strain.', IMG_HERO_RECRUIT, ['Short-notice deployment', 'Clear assignment durations', 'Consistent oversight'], ['Specify dates and headcount', 'Approval of staffing quotation', 'Scheduled deployment and completion check'], 5),
-
-    // B. Domestic & Household
+    // A. Domestic & Household
     makeService('srv-dom-1', 'cat-domestic', 'house-cleaning', 'House Cleaning', 'Thorough residential deep cleaning, move-in prep, and recurring upkeep.', 'Our registered cleaning teams deliver spotless kitchens, bathrooms, upholstery, and living spaces using safe, effective methods suited to modern homes.', IMG_DOMESTIC, ['Vetted domestic cleaning professionals', 'Flexible one-off or weekly schedules', 'Supervised quality checklist'], ['Confirm home size and priority rooms', 'Provider dispatched on your preferred date', 'Adrisah checks in after completion'], 1, true),
     makeService('srv-dom-2', 'cat-domestic', 'house-helpers', 'House Helpers', 'Trustworthy part-time or live-in household assistants for busy families.', 'Find dependable domestic assistance matched carefully to your family routine, household rules, and location across Zambia.', IMG_DOMESTIC, ['Background-checked candidates', 'Reference verification before placement', 'Coordinator support during settling-in'], ['Share household duties and hours', 'Coordinator shortlists suitable helpers', 'Supervised start and placement confirmation'], 2),
     makeService('srv-dom-3', 'cat-domestic', 'babysitting', 'Babysitting', 'Caring, vetted childminders for evenings, weekends, and workdays.', 'Rest easy with responsible babysitters vetted for patience, reliability, and child-safety awareness.', IMG_DOMESTIC, ['Attentive, verified caregivers', 'Emergency-ready communication', 'Short-term or recurring bookings'], ['Share ages, schedule, and special notes', 'Caregiver matched by Adrisah team', 'Direct confirmation prior to arrival'], 3),

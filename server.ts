@@ -33,7 +33,6 @@ import {
 import {
   type AuthedRequest,
   createSessionToken,
-  extractAuthUser,
   requireAuth,
   requireRole,
 } from './server/auth.ts';
@@ -187,7 +186,10 @@ function buildAdminStats(state: DatabaseState): AdminOverviewStats {
 
 function formatError(error: unknown, fallback = 'An unexpected error occurred.'): string {
   if (error instanceof z.ZodError) {
-    return error.issues[0]?.message || 'Please check the form inputs.';
+    const issue = error.issues[0];
+    if (!issue) return 'Please check the form inputs.';
+    const field = issue.path.length > 0 ? `${issue.path.join('.')}: ` : '';
+    return `${field}${issue.message}`;
   }
   if (error instanceof Error && error.message) {
     return error.message;
@@ -1690,6 +1692,11 @@ async function startServer() {
     }
   });
 
+  // Ensure unknown API routes always return JSON 404 in both dev and production
+  app.use('/api', (_req, res) => {
+    res.status(404).json({ error: 'API route not found.' });
+  });
+
   // Mount Vite middleware in dev, static build in prod
   const isProd = process.env.NODE_ENV === 'production';
   if (!isProd) {
@@ -1701,11 +1708,7 @@ async function startServer() {
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');
     app.use(express.static(distDir));
-    app.get('*', (req, res) => {
-      if (req.path.startsWith('/api/')) {
-        res.status(404).json({ error: 'API route not found.' });
-        return;
-      }
+    app.get('*', (_req, res) => {
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }
