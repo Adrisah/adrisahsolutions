@@ -51,13 +51,8 @@ const VALID_VIEWS = new Set<AppView>([
   'admin-login',
 ]);
 
-function readInitialView(): AppView {
-  const hash = window.location.hash.replace(/^#\/?/, '') as AppView;
-  return VALID_VIEWS.has(hash) ? hash : 'home';
-}
-
 export default function App() {
-  const [view, setView] = useState<AppView>(readInitialView);
+  const [view, setView] = useState<AppView>('home');
   const [user, setUser] = useState<PublicUser | null>(null);
   const [categories, setCategories] = useState<ServiceCategory[]>([]);
   const [services, setServices] = useState<ServiceItem[]>([]);
@@ -100,9 +95,16 @@ export default function App() {
 
   useEffect(() => {
     void loadCatalog();
+    // Always open on the Home page first after the intro; subsequent tab navigation uses hashes
+    if (window.location.hash) {
+      window.history.replaceState(null, '', window.location.pathname + window.location.search);
+    }
     const onHashChange = () => {
       const hash = window.location.hash.replace(/^#\/?/, '') as AppView;
-      if (VALID_VIEWS.has(hash)) {
+      if (!hash) {
+        setView('home');
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      } else if (VALID_VIEWS.has(hash)) {
         setView(hash);
         window.scrollTo({ top: 0, behavior: 'smooth' });
       }
@@ -151,7 +153,15 @@ export default function App() {
 
   return (
     <div className="flex min-h-screen flex-col bg-white text-brand-900">
-      {showIntro && <LogoIntro3D onFinish={() => setShowIntro(false)} />}
+      {showIntro && (
+        <LogoIntro3D
+          onFinish={() => {
+            setShowIntro(false);
+            setView('home');
+            window.scrollTo({ top: 0 });
+          }}
+        />
+      )}
       <Navbar
         currentView={view}
         user={user}
