@@ -1692,6 +1692,18 @@ async function startServer() {
     }
   });
 
+  // Serve favicon.ico cleanly so browsers never log a 404
+  app.get('/favicon.ico', (_req, res) => {
+    const prodIcon = path.resolve(process.cwd(), 'dist', 'favicon.svg');
+    const devIcon = path.resolve(process.cwd(), 'public', 'favicon.svg');
+    const iconPath = fs.existsSync(prodIcon) ? prodIcon : devIcon;
+    if (fs.existsSync(iconPath)) {
+      res.type('image/svg+xml').sendFile(iconPath);
+      return;
+    }
+    res.status(204).end();
+  });
+
   // Ensure unknown API routes always return JSON 404 in both dev and production
   app.use('/api', (_req, res) => {
     res.status(404).json({ error: 'API route not found.' });
@@ -1707,8 +1719,20 @@ async function startServer() {
     app.use(vite.middlewares);
   } else {
     const distDir = path.resolve(process.cwd(), 'dist');
-    app.use(express.static(distDir));
+    app.use(
+      express.static(distDir, {
+        setHeaders: (res, filePath) => {
+          if (filePath.endsWith('index.html')) {
+            // Never cache index.html so browsers always load current hashed CSS/JS filenames
+            res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
+          } else if (filePath.includes(`${path.sep}assets${path.sep}`)) {
+            res.setHeader('Cache-Control', 'public, max-age=31536000, immutable');
+          }
+        },
+      })
+    );
     app.get('*', (_req, res) => {
+      res.setHeader('Cache-Control', 'no-store, no-cache, must-revalidate');
       res.sendFile(path.join(distDir, 'index.html'));
     });
   }
